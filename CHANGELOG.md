@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.7 - 2026-11-28 - Labyrinth of the Ancients terrain and comet placement
+
+- **Marked the poison descent before Bone Dragon.** On BossModReborn, the Labyrinth radar outlines the six poison patches and movement avoids them.
+- **Aligned the Allagan Bomb arena with the lava boundary.** The arena follows the dry floor during the Vassago fight.
+- **Added comet placement guidance for King Behemoth.** The marked player sees and avoids a temporary circle around the boss until the comet drops. Ecliptic Meteor retains its shelter guidance.
+
 ## 3.3.1.6 - 2026-11-28 - Forgotten but Not Gone movement map
 
 - **Added a movement map for Forgotten but Not Gone.** On BossModReborn, radar outlines the upper bank and the crate floor. Combat movement uses the local floor bounds, and quest navigation paths straight to the live crate from the east descent.
