@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.10 - 2026-11-28 - Forgotten but Not Gone bridge routing
+
+- **Updated Forgotten but Not Gone crate navigation.** BossModReborn keeps the bridge edge in its movement bounds and rejects incomplete or wrong-floor route legs.
+
 ## 3.3.1.9 - 2026-11-28 - Forgotten but Not Gone west-shelf recovery
 
 - **Added recovery for the west shelf in Forgotten but Not Gone.** BossModReborn jumps onto the bank and resumes navigation to the stolen crate.
