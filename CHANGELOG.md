@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.6 - 2026-11-28 - Forgotten but Not Gone movement map
+
+- **Added a movement map for Forgotten but Not Gone.** On BossModReborn, radar outlines the upper bank and the crate floor. Combat movement uses the local floor bounds, and quest navigation paths straight to the live crate from the east descent.
+
 ## 3.3.1.5 - 2026-11-28 - Lord of the Inferno radar
 
 - **Fixed Lord of the Inferno radar timing.** On BossModReborn, the radar stays visible between casts while encounter enemies are in combat. The Devastate outline clears when the cast resolves or expires.
