@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.9 - 2026-11-28 - Forgotten but Not Gone west-shelf recovery
+
+- **Added recovery for the west shelf in Forgotten but Not Gone.** BossModReborn jumps onto the bank and resumes navigation to the stolen crate.
+
 ## 3.3.1.8 - 2026-11-28 - Amon's Curtain Call radar
 
 - **Outlined Amon's Curtain Call shelters on radar.** In Syrcus Tower, the small safe spots behind the ice pillars use the same shapes as movement guidance.
