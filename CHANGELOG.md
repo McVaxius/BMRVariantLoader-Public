@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.8 - 2026-11-28 - Amon's Curtain Call radar
+
+- **Outlined Amon's Curtain Call shelters on radar.** In Syrcus Tower, the small safe spots behind the ice pillars use the same shapes as movement guidance.
+
 ## 3.3.1.7 - 2026-11-28 - Labyrinth of the Ancients terrain and comet placement
 
 - **Marked the poison descent before Bone Dragon.** On BossModReborn, the Labyrinth radar outlines the six poison patches and movement avoids them.
