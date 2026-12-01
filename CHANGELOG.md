@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.11 - 2026-12-01 - Aethertek Dalamud compatibility
+
+- **Updated Aethertek plugins for Dalamud 15.0.4.2.** This compatibility rollout includes GMC and the other Aethertek plugin updates in the installer.
+- Open the Dalamud Plugin Installer and check for updates.
+
 ## 3.3.1.10 - 2026-11-28 - Forgotten but Not Gone bridge routing
 
 - **Updated Forgotten but Not Gone crate navigation.** BossModReborn keeps the bridge edge in its movement bounds and rejects incomplete or wrong-floor route legs.
