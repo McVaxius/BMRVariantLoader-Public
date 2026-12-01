@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.12 - 2026-12-01 - Native radar routing
+
+- **Fixed supplemental radar placement on BossModReborn.** Vanguard Electrobeam and supported solo-duty cues draw in the native radar window. The native boss controls remain available.
+
 ## 3.3.1.11 - 2026-12-01 - Aethertek Dalamud compatibility
 
 - **Updated Aethertek plugins for Dalamud 15.0.4.2.** This compatibility rollout includes GMC and the other Aethertek plugin updates in the installer.
