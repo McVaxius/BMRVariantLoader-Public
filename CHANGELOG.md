@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.13 - 2026-12-01 - Shinryu Unreal bridge and splash artwork
+
+- **Added Shinryu Unreal bridge guidance.** After Tail Spit, movement assistance uses the measured bridge approach and a jump route back to the main platform when active hazards allow it.
+- **Updated the settings splashes.** The window uses fourteen new illustrations.
+
+
 ## 3.3.1.12 - 2026-12-01 - Native radar routing
 
 - **Fixed supplemental radar placement on BossModReborn.** Vanguard Electrobeam and supported solo-duty cues draw in the native radar window. The native boss controls remain available.
