@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.14 - 2026-12-05 - BossModReborn compatibility
+
+- **Updated BossModReborn compatibility.** Rebuilt GMC against the latest stable release to address errors in healer rotations, the Sastasha radar, and bundled cooldown plans.
+
 ## 3.3.1.13 - 2026-12-01 - Shinryu Unreal bridge and splash artwork
 
 - **Added Shinryu Unreal bridge guidance.** After Tail Spit, movement assistance uses the measured bridge approach and a jump route back to the main platform when active hazards allow it.
