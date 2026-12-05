@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.15 - 2026-12-05 - BossModReborn targeting
+
+- **Fixed duty enemy engagement on BossModReborn.** GMC can engage eligible enemies again on BossModReborn 7.5.8.15.
+- **Fixed Giant Clam targeting in Sastasha on BossModReborn.** GMC skips closed clams and prioritizes nearby Shade Seekers until the shell opens.
+
 ## 3.3.1.14 - 2026-12-05 - BossModReborn compatibility
 
 - **Updated BossModReborn compatibility.** Rebuilt GMC against the latest stable release to address errors in healer rotations, the Sastasha radar, and bundled cooldown plans.
