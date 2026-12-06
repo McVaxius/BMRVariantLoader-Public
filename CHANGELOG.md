@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.17 - 2026-12-06 - Bundled presets
+
+- **Fixed bundled preset updates.** GMC replaces same-name saved copies of its six bundled presets with read-only defaults, including the melee preset used by Beastmaster.
+
 ## 3.3.1.16 - 2026-12-06 - Phantom Gaius melee movement
 
 - **Fixed melee movement during Phantom Gaius.** In the Praetorium, tanks and melee DPS move into range of a targetable clone during Gaius's adds phase.
