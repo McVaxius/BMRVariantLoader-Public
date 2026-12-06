@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.19 - 2026-12-06 - Beastmaster cast movement and familiar choice
+
+- **Fixed Battlehorn movement.** Beastmaster pauses automatic movement on BossModReborn long enough to cast when the current position is safe.
+- **Updated familiar selection in parties.** Beastmasters get first choice by alphabetical order, prefer familiars that are still unused, and summon a duplicate when needed.
+
 ## 3.3.1.18 - 2026-12-06 - Beastmaster summons
 
 - **Fixed Beastmaster summons in combat.** On BossModReborn, Beastmaster uses an assigned Battlehorn when its familiar is absent, even if combat starts during notebook setup. The existing Hold strategy withholds summons.
