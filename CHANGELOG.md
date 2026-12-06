@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.20 - 2026-12-06 - Beastmaster horn fallback
+
+- **Fixed Battlehorn availability.** Beastmaster can summon from an assigned, usable horn before the familiar notebook and other party members’ familiars are visible.
+
 ## 3.3.1.19 - 2026-12-06 - Beastmaster cast movement and familiar choice
 
 - **Fixed Battlehorn movement.** Beastmaster pauses automatic movement on BossModReborn long enough to cast when the current position is safe.
