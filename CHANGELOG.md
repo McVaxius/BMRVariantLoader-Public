@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.16 - 2026-12-06 - Phantom Gaius melee movement
+
+- **Fixed melee movement during Phantom Gaius.** In the Praetorium, tanks and melee DPS move into range of a targetable clone during Gaius's adds phase.
+
 ## 3.3.1.15 - 2026-12-05 - BossModReborn targeting
 
 - **Fixed duty enemy engagement on BossModReborn.** GMC can engage eligible enemies again on BossModReborn 7.5.8.15.
