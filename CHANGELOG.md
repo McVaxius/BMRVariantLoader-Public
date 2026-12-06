@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.18 - 2026-12-06 - Beastmaster summons
+
+- **Fixed Beastmaster summons in combat.** On BossModReborn, Beastmaster uses an assigned Battlehorn when its familiar is absent, even if combat starts during notebook setup. The existing Hold strategy withholds summons.
+
 ## 3.3.1.17 - 2026-12-06 - Bundled presets
 
 - **Fixed bundled preset updates.** GMC replaces same-name saved copies of its six bundled presets with read-only defaults, including the melee preset used by Beastmaster.
