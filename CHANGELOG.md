@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.21 - 2026-12-09 - Beastmaster familiar cycling
+
+- **Added Beastmaster familiar cycling.** On BossModReborn, Beastmaster spends offensive Tempered Release first, then uses Parting Blow when another Battlehorn is ready.
+- **Added single-target Final Sting.** Wespe uses Final Sting when it is ready, only one enemy is in the blast area, and another Battlehorn is ready.
+
 ## 3.3.1.20 - 2026-12-06 - Beastmaster horn fallback
 
 - **Fixed Battlehorn availability.** Beastmaster can summon from an assigned, usable horn before the familiar notebook and other party members’ familiars are visible.
