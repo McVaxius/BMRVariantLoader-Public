@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.25 - 2026-12-10 - Sastasha combat targeting
+
+- **Updated Sastasha targeting on BossModReborn.** The Current module prioritizes Shade Seekers and keeps Giant Clams in combat target selection through their closed-shell phase.
+
 ## 3.3.1.24 - 2026-12-10 - Rotation and plan restoration
 
 - **Fixed missing rotations and cooldown plans.** GMC can restore its bundled suite on BossModReborn or GodMod when FrenRider applies a preset.
