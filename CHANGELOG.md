@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.24 - 2026-12-10 - Rotation and plan restoration
+
+- **Fixed missing rotations and cooldown plans.** GMC can restore its bundled suite on BossModReborn or GodMod when FrenRider applies a preset.
+
 ## 3.3.1.23 - 2026-12-10 - Sastasha Speedrun
 
 - **Updated Sastasha targeting on BossModReborn.** GMC skips Giant Clams. Shade Seekers are eligible only while both you and the Seeker are inside Chopper's arena.
