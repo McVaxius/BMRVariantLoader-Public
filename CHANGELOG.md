@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.26 - 2026-12-10 - Force Reload and preset recovery
+
+- **Added Force Reload.** The red button reloads the selected module pack during combat. Reloading can reset active encounter tracking.
+- **Fixed bundled preset recovery.** GMC reconnects the saved AI preset if it was cleared during an update and the native AI is still active.
+
 ## 3.3.1.25 - 2026-12-10 - Sastasha combat targeting
 
 - **Updated Sastasha targeting on BossModReborn.** The Current module prioritizes Shade Seekers and keeps Giant Clams in combat target selection through their closed-shell phase.
