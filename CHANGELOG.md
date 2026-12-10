@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.23 - 2026-12-10 - Sastasha Speedrun
+
+- **Updated Sastasha targeting on BossModReborn.** GMC skips Giant Clams. Shade Seekers are eligible only while both you and the Seeker are inside Chopper's arena.
+- **Added the Sastasha Speedrun module option.** Select Speedrun in GMC's Sastasha module dropdown to also bypass the last Reaver pack before Denn the Orcatoothed.
+
 ## 3.3.1.22 - 2026-12-09 - Sastasha clam targeting
 
 - **Fixed Giant Clam targeting in Sastasha.** BossModReborn prioritizes an open clam in the current fight and attacks nearby Shade Seekers while the shell is closed.
