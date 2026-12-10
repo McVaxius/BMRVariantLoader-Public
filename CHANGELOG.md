@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.22 - 2026-12-09 - Sastasha clam targeting
+
+- **Fixed Giant Clam targeting in Sastasha.** BossModReborn prioritizes an open clam in the current fight and attacks nearby Shade Seekers while the shell is closed.
+
 ## 3.3.1.21 - 2026-12-09 - Beastmaster familiar cycling
 
 - **Added Beastmaster familiar cycling.** On BossModReborn, Beastmaster spends offensive Tempered Release first, then uses Parting Blow when another Battlehorn is ready.
