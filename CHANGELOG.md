@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.28 - 2026-12-12 - History Repeating targeting
+
+- **Fixed targeting in History Repeating.** The combat rotation gets a target when one of the Siren's eligible charmed enemies remains alive between waves.
+
 ## 3.3.1.27 - 2026-12-12 - Dalamud 15.0.4.3
 
 - **Rebuilt for Dalamud 15.0.4.3.**
