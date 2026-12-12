@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.27 - 2026-12-12 - Dalamud 15.0.4.3
+
+- **Rebuilt for Dalamud 15.0.4.3.**
+
 ## 3.3.1.26 - 2026-12-10 - Force Reload and preset recovery
 
 - **Added Force Reload.** The red button reloads the selected module pack during combat. Reloading can reset active encounter tracking.
