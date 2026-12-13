@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.33 - 2026-12-13 - Escape from Castrum Centri
+
+- **Fixed targeting in Escape from Castrum Centri on BossMod Reborn.** The rotation picks up the remaining hostile in the hostage room and attacks the current Magitek Field Generator before its Vanguard. GMC uses the duty's existing objective order.
+
 ## 3.3.1.32 - 2026-12-13 - Force Reload
 
 - **Fixed Force Reload during combat.** GMC can now reload the active zone module mid-pull.
