@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.31 - 2026-12-13 - Duty Enemy Engagement
+
+- **Fixed Duty Enemy Engagement on BossMod Reborn 7.5.8.16.** GMC supplies a target before the active preset's rotations run.
+
 ## 3.3.1.30 - 2026-12-13 - BossMod Reborn compatibility
 
 - **Fixed loading on stable BossMod Reborn.** The regular Aethertek update works with BossMod Reborn 7.5.8.15 and keeps rotation and cooldown plan support for the 7.5.8.16 planner.
