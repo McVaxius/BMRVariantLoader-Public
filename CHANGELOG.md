@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.29 - 2026-12-13 - BossModReborn rotations
+
+- **Restored job rotations on BossModReborn.** GMC provides the rotations, reinstates the VBM presets, and loads its bundled cooldown plans through BMR's new planner.
+- **BossModReborn setup.** Install BMR 7.5.8.16 and update FrenRider to 4.1.0.42 if you use it to select presets. BMR 7.5.8.16 is currently available through Dalamud's plugin testing channel.
+
 ## 3.3.1.28 - 2026-12-12 - History Repeating targeting
 
 - **Fixed targeting in History Repeating.** The combat rotation gets a target when one of the Siren's eligible charmed enemies remains alive between waves.
