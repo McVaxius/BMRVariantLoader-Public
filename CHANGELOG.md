@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.32 - 2026-12-13 - Force Reload
+
+- **Fixed Force Reload during combat.** GMC can now reload the active zone module mid-pull.
+
 ## 3.3.1.31 - 2026-12-13 - Duty Enemy Engagement
 
 - **Fixed Duty Enemy Engagement on BossMod Reborn 7.5.8.16.** GMC supplies a target before the active preset's rotations run.
