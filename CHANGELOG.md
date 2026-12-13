@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.35 - 2026-12-13 - BossMod Reborn preset recovery
+
+- **Fixed active preset recovery after a GMC reload on the BossMod Reborn planner.** GMC reconnects the selected preset to the newly loaded rotation modules so it can resume attacking.
+
 ## 3.3.1.34 - 2026-12-13 - Escape from Castrum Centri
 
 - **Fixed the approach to the final Magitek Field Generator on BossMod Reborn.** GMC routes around the raised corner where characters could get stuck before reaching the generator.
