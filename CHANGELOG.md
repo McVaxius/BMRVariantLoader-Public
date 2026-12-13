@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.30 - 2026-12-13 - BossMod Reborn compatibility
+
+- **Fixed loading on stable BossMod Reborn.** The regular Aethertek update works with BossMod Reborn 7.5.8.15 and keeps rotation and cooldown plan support for the 7.5.8.16 planner.
+
 ## 3.3.1.29 - 2026-12-13 - BossModReborn rotations
 
 - **Restored job rotations on BossModReborn.** GMC provides the rotations, reinstates the VBM presets, and loads its bundled cooldown plans through BMR's new planner.
