@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.36 - 2026-12-14 - Targeting and slidecasting
+
+- **Fixed** automatic targeting after upgrading to BossMod Reborn 7.5.8.16. GMC carries forward previously enabled actions and automatic targeting when the new settings have yet to be saved.
+- **Added** **Prefer slidecasting**, off by default. It limits new casts when there is too little time before the next dodge.
+
 ## 3.3.1.35 - 2026-12-13 - BossMod Reborn preset recovery
 
 - **Fixed active preset recovery after a GMC reload on the BossMod Reborn planner.** GMC reconnects the selected preset to the newly loaded rotation modules so it can resume attacking.
