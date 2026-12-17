@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.39 - 2026-12-17 - The Beast Within targeting
+
+- **Fixed targeting in The Beast Within on BossMod Reborn.** During the fight, the module switches from a protected enemy to a nearby Tonberry Creeper it can damage.
+
 ## 3.3.1.38 - 2026-12-17 - WigglyQuest solo duties
 
 - **Added the WigglyQuest autorotation preset** for solo duties. It includes rotations for all 21 combat jobs and uses WigglyQuest’s per-duty settings when it supplies them.
