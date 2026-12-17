@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.38 - 2026-12-17 - WigglyQuest solo duties
+
+- **Added the WigglyQuest autorotation preset** for solo duties. It includes rotations for all 21 combat jobs and uses WigglyQuest’s per-duty settings when it supplies them.
+
 ## 3.3.1.37 - 2026-12-17 - Healer thresholds
 
 - **Updated Dhog White Mage, Scholar, Astrologian and Sage** with RotationSolver Reborn's default single-target and party healing thresholds, including separate spell, ability and regeneration thresholds.
