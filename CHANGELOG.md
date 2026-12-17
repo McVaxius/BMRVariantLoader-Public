@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.3.1.37 - 2026-12-17 - Healer thresholds
+
+- **Updated Dhog White Mage, Scholar, Astrologian and Sage** with RotationSolver Reborn's default single-target and party healing thresholds, including separate spell, ability and regeneration thresholds.
+- **Added preset controls** for the healing thresholds, the co-healer spell policy and job-specific limits. Scholar leaves more minor damage to Eos.
+
 ## 3.3.1.36 - 2026-12-14 - Targeting and slidecasting
 
 - **Fixed** automatic targeting after upgrading to BossMod Reborn 7.5.8.16. GMC carries forward previously enabled actions and automatic targeting when the new settings have yet to be saved.
