@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.4.0.1 - 2026-12-20 - Scholar damage priorities
+
+- **Updated automatic Dhog Scholar damage** to follow RotationSolver Reborn's spell priorities. At level 80, Scholar refreshes worthwhile Biolysis, uses Art of War against two or more nearby enemies, and uses Broil III against a single target when it can cast. Ruin II covers movement.
+
 ## 3.4.0.0 - 2026-12-18 - Interaction movement protection
 
 - **Added “Don’t move while interactions are active.”** This setting is on by default. BossMod Reborn pauses automatic movement during game interactions and resumes when they end. Change the setting in GMC’s combat controls.
