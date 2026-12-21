@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.4.0.2 - 2026-12-21 - Shared healer settings and slidecasting
+
+- **Added Healers to the GMC toolbar with BossMod Reborn.** Set shared and job-specific healing percentages using RotationSolver Reborn defaults. The supplied healer presets inherit those values. Custom presets can override individual percentages.
+- **Updated automatic Dhog Sage, White Mage, and Astrologian damage** with BossMod Reborn. Their presets use RotationSolver Reborn priorities for area damage, damage-over-time spells, and movement.
+- **Fixed Prefer slidecasting** so navigation can start when an active spell is confirmed while the cast bar is still running. The option also leaves room for movement before another cast starts.
+
 ## 3.4.0.1 - 2026-12-20 - Scholar damage priorities
 
 - **Updated automatic Dhog Scholar damage** to follow RotationSolver Reborn's spell priorities. At level 80, Scholar refreshes worthwhile Biolysis, uses Art of War against two or more nearby enemies, and uses Broil III against a single target when it can cast. Ruin II covers movement.
