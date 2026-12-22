@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.0 - 2026-12-21 - Combat during status afflictions
+
+- **Fixed stalled rotations during Pacification, Silence, and Amnesia on BossMod Reborn.** When the game rejects an automated skill because of an affliction, the rotation can use other available skills already in its queue.
+
 ## 3.4.0.2 - 2026-12-21 - Shared healer settings and slidecasting
 
 - **Added Healers to the GMC toolbar with BossMod Reborn.** Set shared and job-specific healing percentages using RotationSolver Reborn defaults. The supplied healer presets inherit those values. Custom presets can override individual percentages.
