@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.2 - 2026-12-22 - Slidecasting timing
+
+- **Updated Prefer slidecasting.** When GMC already needs to move, it now waits until both cast timers show 0.35 seconds or less, or the spell lands. Urgent dodges still take priority. This change is intended to reduce interruptions on spells such as Ruin.
+
 ## 3.5.0.1 - 2026-12-21 - Training dummies
 
 - **Added Ignore training dummies.** Automatic targeting and attacks skip striking dummies by default, even when you select one yourself. Turn the setting off for rotation practice.
