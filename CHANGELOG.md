@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.1 - 2026-12-21 - Training dummies
+
+- **Added Ignore training dummies.** Automatic targeting and attacks skip striking dummies by default, even when you select one yourself. Turn the setting off for rotation practice.
+- **Fixed loading the interface in languages other than English.** The movement setting for interactions now has a translated label and tooltip in every supported language.
+
 ## 3.5.0.0 - 2026-12-21 - Combat during status afflictions
 
 - **Fixed stalled rotations during Pacification, Silence, and Amnesia on BossMod Reborn.** When the game rejects an automated skill because of an affliction, the rotation can use other available skills already in its queue.
