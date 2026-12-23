@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.3 - 2026-12-22 - Beastmaster preparation
+
+- **Fixed familiar preparation with current BossMod Reborn.** Outside the Crucible, GMC now reads your active Beastmaster preset or encounter plan and respects the Use actions setting.
+
 ## 3.5.0.2 - 2026-12-22 - Slidecasting timing
 
 - **Updated Prefer slidecasting.** When GMC already needs to move, it now waits until both cast timers show 0.35 seconds or less, or the spell lands. Urgent dodges still take priority. This change is intended to reduce interruptions on spells such as Ruin.
