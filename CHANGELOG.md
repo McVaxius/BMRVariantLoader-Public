@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.4 - 2026-12-23 - Duty targeting
+
+- **Fixed Engaged targeting with BossMod Reborn.** In duties such as Brayflox’s Longstop, automatic targeting can assist a fighting party member or Duty Support NPC when their enemy is already in combat and has yet to select a target.
+- **Fixed final-wave targeting in History Repeating.** The rotation picks up the Charmed Captain when he’s the remaining attackable thrall, even if the Siren is still selected.
+
 ## 3.5.0.3 - 2026-12-22 - Beastmaster preparation
 
 - **Fixed familiar preparation with current BossMod Reborn.** Outside the Crucible, GMC now reads your active Beastmaster preset or encounter plan and respects the Use actions setting.
