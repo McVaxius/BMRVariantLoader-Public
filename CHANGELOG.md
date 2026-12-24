@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.5 - 2026-12-24 - One radar for duty warnings
+
+- **Fixed duplicate radar windows.** God Mod Companion shows its duty warnings in the host plugin's built-in radar. Trash and boss warnings can appear together during an encounter. The host radar setting controls the display.
+
 ## 3.5.0.4 - 2026-12-23 - Duty targeting
 
 - **Fixed Engaged targeting with BossMod Reborn.** In duties such as Brayflox’s Longstop, automatic targeting can assist a fighting party member or Duty Support NPC when their enemy is already in combat and has yet to select a target.
