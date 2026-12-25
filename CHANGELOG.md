@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.6 - 2026-12-25 - Crewcible movement
+
+- **Fixed automatic movement stopping at the start of Crewcible combat with BossMod Reborn.** When BossMod Reborn owns movement, it now keeps applying the encounter's movement plan after the opening attack.
+
 ## 3.5.0.5 - 2026-12-24 - One radar for duty warnings
 
 - **Fixed duplicate radar windows.** God Mod Companion shows its duty warnings in the host plugin's built-in radar. Trash and boss warnings can appear together during an encounter. The host radar setting controls the display.
