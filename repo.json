@@ -3,8 +3,8 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "3.5.0.6",
-    "Description": "Encounter additions, Praetorium timelines, bundled cooldown plans and GMC's own AethertekUI encounter browser. Enable either GodMod or BossModReborn; GMC selects the active backend and its matching bundled module pack, preferring GodMod if both are active. Enable only one backend because they share native IPC names. Each backend retains its native settings, autorotation and AI windows; GMC does not inject their UI. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
+    "AssemblyVersion": "4.0.0.0",
+    "Description": "Adds encounters, cooldown plans and an encounter browser. Uses God Mod when enabled and starts its own bundled combat backend otherwise. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
     "ApplicableVersion": "any",
     "Tags": [
       "bossmod",
@@ -14,16 +14,13 @@
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
-    "CanUnloadAsync": false,
+    "CanUnloadAsync": true,
     "LoadPriority": -100,
-    "Punchline": "Experimental encounters, plans and tools for GodMod or BossModReborn",
+    "Punchline": "Encounters, plans and tools for God Mod or the GMC backend",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v3.5.0.10/latest.zip",
-    "TestingAssemblyVersion": "3.5.0.10",
-    "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- **MOGTOME 4.3.0.6 can find the Boss Mod Reborn runtime bundled with GMC.** Its combat startup checks now resolve the running backend and its presets. Update God Mod Companion through Dalamud testing to use it with your existing MOGTOME, DAD 2.1.0.41, and WigglyQuest installations."
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.0.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.0.0.0/latest.zip"
   }
 ]
