@@ -21,6 +21,38 @@
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.6/latest.zip"
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v3.5.0.7/latest.zip",
+    "TestingAssemblyVersion": "3.5.0.7",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "- **Replaced the upstream BossMod Reborn backend.** GMC now uses its own build of BossMod Reborn 7.5.8.37. The backend imports your existing settings, presets and plans on first run.\n- **To test the cutover**, enable plugin testing in Dalamud and select the GMC testing version. Disable official BossMod Reborn in every Dalamud profile and wait for it to unload. Install and enable **God Mod Companion Backend** from the GMC repository. Players using God Mod should keep it as their only active combat backend."
+  },
+  {
+    "Author": "The Combat Reborn Team",
+    "Name": "God Mod Companion Backend",
+    "InternalName": "GmcBossMod",
+    "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
+    "Description": "The pinned combat backend for God Mod Companion. Disable official BossMod Reborn before enabling this plugin.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "combat",
+      "boss",
+      "dodge",
+      "mechanics",
+      "pve",
+      "raids",
+      "trials"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Pinned combat backend for God Mod Companion",
+    "AcceptsFeedback": true,
+    "AssemblyVersion": "0.0.0.0",
+    "IsTestingExclusive": true,
+    "TestingAssemblyVersion": "7.5.8.37",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v3.5.0.7/gmc-backend.zip"
   }
 ]
