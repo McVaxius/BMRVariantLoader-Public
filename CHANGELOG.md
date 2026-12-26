@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.10 - 2026-12-26 - Testing with MOGTOME compatibility
+
+- **MOGTOME 4.3.0.6 can find the Boss Mod Reborn runtime bundled with GMC.** Its combat startup checks now resolve the running backend and its presets. Update God Mod Companion through Dalamud testing to use it with your existing MOGTOME, DAD 2.1.0.41, and WigglyQuest installations.
+
 ## 3.5.0.9 - 2026-12-26 - Testing with WigglyQuest compatibility
 
 - **WigglyQuest can find GMC’s bundled Boss Mod Reborn.** Select **Boss Mod Reborn** in WigglyQuest. GMC supplies the combat backend and recognizes the same preset IPC and AI commands as the pinned Reborn build. Install or update GMC through Dalamud testing.
