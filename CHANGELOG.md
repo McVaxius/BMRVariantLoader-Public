@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.0.0.0 - 2026-12-26 - Bundled combat backend
+
+- **Updated combat setup.** Install or update God Mod Companion from the [Aethertek repository](https://aethertek.io/x.json). GMC starts its bundled Boss Mod Reborn 7.5.8.37 and imports compatible settings, presets and plans from your previous installation. GMC disables the old backend automatically.
+- **Kept existing integrations working.** We had to do something a little silly. GMC introduces its bundled combat engine as Boss Mod Reborn so MOGTOME, WigglyQuest and DAD can find it. Select **Boss Mod Reborn** in WigglyQuest.
+- **God Mod is coming soon.** God Mod takes priority when enabled. We’ll retire the BMR skinwalker once God Mod is out and the integrations are ready.
+
 ## 3.5.0.10 - 2026-12-26 - Testing with MOGTOME compatibility
 
 - **MOGTOME 4.3.0.6 can find the Boss Mod Reborn runtime bundled with GMC.** Its combat startup checks now resolve the running backend and its presets. Update God Mod Companion through Dalamud testing to use it with your existing MOGTOME, DAD 2.1.0.41, and WigglyQuest installations.
