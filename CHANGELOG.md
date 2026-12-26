@@ -6,6 +6,7 @@ Only content marked Public is listed. Entries describe released versions unless 
 
 - **Replaced the upstream BossMod Reborn backend.** GMC now uses its own build of BossMod Reborn 7.5.8.37. The backend imports your existing settings, presets and plans on first run.
 - **To test the cutover**, enable plugin testing in Dalamud and select the GMC testing version. Disable official BossMod Reborn in every Dalamud profile and wait for it to unload. Install and enable **God Mod Companion Backend** from the GMC repository. Players using God Mod should keep it as their only active combat backend.
+- **Combined Aethertek repository users** need to add the [direct GMC repository](https://raw.githubusercontent.com/McVaxius/BMRVariantLoader-Public/main/repo.json) in Dalamud to install the backend. The combined feed carries the GMC testing update.
 
 ## 3.5.0.6 - 2026-12-25 - Crewcible movement
 
