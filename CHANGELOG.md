@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 3.5.0.8 - 2026-12-26 - Testing with the bundled combat backend
+
+- **Install God Mod Companion to get the combat backend.** The testing update bundles the pinned BossMod Reborn 7.5.8.37 build. GMC disables official BossMod Reborn and the separate God Mod Companion Backend when it finds them loaded. Existing GMC backend settings, presets, and plans carry over. On first use, GMC imports compatible settings and plans from official BossMod Reborn.
+- **Try the update through Dalamud testing.** Enable plugin testing in Dalamud and select **Receive plugin testing versions** for God Mod Companion.
+- **God Mod takes priority when enabled.** Switching providers during a session requires a God Mod build that supports the GMC handoff. Older integration builds may still report BossMod missing until they’re updated for the bundled backend.
+
 ## 3.5.0.7 - 2026-12-26 - Testing: pinned combat backend
 
 - **Replaced the upstream BossMod Reborn backend.** GMC now uses its own build of BossMod Reborn 7.5.8.37. The backend imports your existing settings, presets and plans on first run.
