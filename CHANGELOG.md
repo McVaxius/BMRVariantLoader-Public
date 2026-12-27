@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.0.1 - 2026-12-26 - Unified AI controls
+
+- **Added unified AI controls.** Use `/bmrai ui` to start or stop automovement, pause movement, toggle actions and choose a preset in one window.
+- **Added follow and targeting controls to the same window.** Choose a party slot, adjust follow behavior and distances, switch between full and positional-only movement, or open the preset editor.
+- **Added encounter and cooldown plan controls.** See the current encounter, select or suspend its supported cooldown plan, and open the GMC encounter browser.
+
 ## 4.1.0.0 - 2026-12-26 - Encounter browser layout
 
 - **Updated the encounter browser.** The global variant choice, Apply variants and combat status sit together. Narrow windows show preferred and actual providers on each encounter card.
