@@ -2,6 +2,12 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.0.0 - 2026-12-26 - Encounter browser layout
+
+- **Updated the encounter browser.** The global variant choice, Apply variants and combat status sit together. Narrow windows show preferred and actual providers on each encounter card.
+- **Grouped pack and module actions.** Open Manage module pack to choose a DLL or paste a download link. Maintenance holds reload and debug actions. On narrow windows, both are under Pack and maintenance. Virtual plans, custom rotations and duty settings open from the encounter browser.
+
+
 ## 4.0.0.0 - 2026-12-26 - Bundled combat backend
 
 - **Updated combat setup.** Install or update God Mod Companion from the [Aethertek repository](https://aethertek.io/x.json). GMC starts its bundled Boss Mod Reborn 7.5.8.37 and imports compatible settings, presets and plans from your previous installation. GMC disables the old backend automatically.
