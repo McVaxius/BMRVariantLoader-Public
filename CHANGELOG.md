@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.0.2 - 2026-12-27 - Combat startup and rotation recovery
+
+- **Fixed Deep Ducking combat startup.** GMC exposes its bundled Boss Mod Reborn correctly to compatible Deep Ducking builds.
+- **Fixed missing rotations.** GMC restores its rotation registrations when they go missing, so preset preparation can recover without enabling FrenRider.
+
 ## 4.1.0.1 - 2026-12-26 - Unified AI controls
 
 - **Added unified AI controls.** Use `/bmrai ui` to start or stop automovement, pause movement, toggle actions and choose a preset in one window.
