@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.0 - 2026-12-27 - Deep Ducking combat diagnostics
+
+- **Added support for Deep Ducking combat diagnostics.** The bundled combat backend records facing decisions and auto-attacks when you enable diagnostics in Deep Ducking 2.3.1.0 or later. The trace is off by default.
+
 ## 4.1.0.3 - 2026-12-27 - GMC mini window
 
 - **Added the compact GMC mini window.** Open it with `/gmc mini` when using the bundled combat backend. It provides encounter variant selection, AI and movement controls, preset actions, cooldown plans, and quick access to follow and targeting settings.
