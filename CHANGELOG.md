@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.1 - 2026-12-29 - Caster stack positioning (Testing)
+
+- **Added an opt-in caster stack positioning preference.** In the bundled backend's **Automovement** window, enable **Prefer healer bubbles for caster stacks**. When a caster is targeted by a group stack, GMC prefers a safe spot inside Sacred Soil or Asylum and in melee range, then inside a bubble, then melee range.
+- **Added a preset override.** Use **Automatic movement → Caster stack positioning** to inherit the global setting, enable it, or disable it for that preset. The global setting starts off.
+
 ## 4.1.1.0 - 2026-12-27 - Deep Ducking combat diagnostics
 
 - **Added support for Deep Ducking combat diagnostics.** The bundled combat backend records facing decisions and auto-attacks when you enable diagnostics in Deep Ducking 2.3.1.0 or later. The trace is off by default.
