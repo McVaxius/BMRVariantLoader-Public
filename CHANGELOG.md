@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.2 - 2026-12-29 - Passive targets in Engaged mode (Testing)
+
+- **Fixed passive target pursuit in Engaged mode.** When automatic targeting is active and you’re out of combat, GMC stops chasing a selected passive enemy and clears the target after two seconds. This is intended to prevent GMC from pulling you off WigglyQuest routes. Aggro and targets required by an encounter or preset still take priority.
+
 ## 4.1.1.1 - 2026-12-29 - Caster stack positioning (Testing)
 
 - **Added an opt-in caster stack positioning preference.** In the bundled backend's **Automovement** window, enable **Prefer healer bubbles for caster stacks**. When a caster is targeted by a group stack, GMC prefers a safe spot inside Sacred Soil or Asylum and in melee range, then inside a bubble, then melee range.
