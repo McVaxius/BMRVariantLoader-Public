@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.3 - 2026-12-29 - Enemy leash resets (Testing)
+
+- **Fixed pursuit of resetting enemies in Engaged mode.** GMC drops a previously engaged enemy when it loses aggro and breaks off or becomes invulnerable, even while your character is still in combat.
+
 ## 4.1.1.2 - 2026-12-29 - Passive targets in Engaged mode (Testing)
 
 - **Fixed passive target pursuit in Engaged mode.** When automatic targeting is active and you’re out of combat, GMC stops chasing a selected passive enemy and clears the target after two seconds. This is intended to prevent GMC from pulling you off WigglyQuest routes. Aggro and targets required by an encounter or preset still take priority.
