@@ -21,6 +21,9 @@
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.0/latest.zip"
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v4.1.1.1/latest.zip",
+    "TestingAssemblyVersion": "4.1.1.1",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "- **Added an opt-in caster stack positioning preference.** In the bundled backend's **Automovement** window, enable **Prefer healer bubbles for caster stacks**. When a caster is targeted by a group stack, GMC prefers a safe spot inside Sacred Soil or Asylum and in melee range, then inside a bubble, then melee range.\n- **Added a preset override.** Use **Automatic movement → Caster stack positioning** to inherit the global setting, enable it, or disable it for that preset. The global setting starts off."
   }
 ]
