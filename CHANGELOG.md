@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.10 - 2026-12-30 - Fren Rider automatic targeting (Testing)
+
+- **Fixed automatic targeting startup with Fren Rider.** GMC's bundled BossMod exposes the targeting setting that Fren Rider reads before enabling automatic targeting. With Fren Rider set to use automatic targeting, the follower can pick up an enemy already fighting the party without a manual target selection.
+
 ## 4.1.1.9 - 2026-12-30 - Combat updates while minimized
 
 - **Fixed missed dodges and stale movement while minimized.** GMC's bundled BossMod now checks mechanics and updates movement on game ticks, including when the game window is minimized.
