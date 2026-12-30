@@ -3,8 +3,8 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "4.1.1.7",
-    "Description": "Adds encounters, cooldown plans and an encounter browser. Uses God Mod when enabled and starts its own bundled combat backend otherwise.",
+    "AssemblyVersion": "4.1.1.8",
+    "Description": "Adds encounters, cooldown plans and an encounter browser. Uses God Mod when enabled and starts its own bundled combat backend otherwise. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
     "ApplicableVersion": "any",
     "Tags": [
       "bossmod",
@@ -19,8 +19,8 @@
     "Punchline": "Encounters, plans and tools for God Mod or the GMC backend",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.7/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.7/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.7/latest.zip"
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip"
   }
 ]
