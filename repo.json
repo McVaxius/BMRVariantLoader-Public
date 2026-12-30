@@ -21,6 +21,9 @@
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.9/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.9/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.9/latest.zip"
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v4.1.1.10/latest.zip",
+    "TestingAssemblyVersion": "4.1.1.10",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "- **Fixed automatic targeting startup with Fren Rider.** GMC's bundled BossMod exposes the targeting setting that Fren Rider reads before enabling automatic targeting. With Fren Rider set to use automatic targeting, the follower can pick up an enemy already fighting the party without a manual target selection."
   }
 ]
