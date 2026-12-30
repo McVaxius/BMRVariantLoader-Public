@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.9 - 2026-12-30 - Combat updates while minimized (Testing)
+
+- **Testing a fix for missed dodges and stale movement while minimized.** GMC's bundled BossMod now checks mechanics and updates movement on game ticks. Enable testing builds for God Mod Companion in Dalamud to try 4.1.1.9 with the client minimized.
+
 ## 4.1.1.8 - 2026-12-30 - Bundled cooldown plan replacement
 
 - **GMC now replaces its bundled cooldown plans on every load and suite restore.** An update or a reload of the same version restores the shipped plans, including Praetorium plans from earlier God Mod builds. To keep a customized plan, make a copy with a new plan ID.
