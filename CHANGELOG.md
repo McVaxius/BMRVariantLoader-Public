@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.6 - 2026-12-30 - Crucible compatibility
+
+- **Fixed Crucible of the Unbroken encounter startup across all five boards.** GMC loads cooldown plans and encounter mechanics with either bundled Boss Mod Reborn or God Mod.
+- **Fixed Younger Tablitaur's Tonze Slash warning.** The warning uses the Elder Tablitaur as its source once that enemy is present.
+
 ## 4.1.1.5 - 2026-12-30 - Suzaku radar and healer settings
 
 - **Fixed a crash when a boss appeared or unloaded while using GMC with God Mod.** Suzaku's Wing and a Prayer warning supports both versions of the encounter API. GMC skips the warning if an older pack cannot provide it on the active API.
