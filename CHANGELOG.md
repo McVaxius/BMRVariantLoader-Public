@@ -2,9 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
-## 4.1.1.3 - 2026-12-29 - Enemy leash resets (Testing)
+## 4.1.1.3 - 2026-12-29 - Engaged targeting and caster stack positioning
 
 - **Fixed pursuit of resetting enemies in Engaged mode.** GMC drops a previously engaged enemy when it loses aggro and breaks off or becomes invulnerable, even while your character is still in combat.
+- **Fixed passive target pursuit in Engaged mode.** With automatic targeting active and your character out of combat, GMC ignores a selected passive enemy for movement and clears the selection after two seconds. This helps prevent passive targets from pulling you away from WigglyQuest routes.
+- **Added opt-in healer bubble positioning for caster stacks.** In **Automovement**, enable **Prefer healer bubbles for caster stacks** to favor safe stack positions inside Sacred Soil or Asylum, with melee range preferred when both are possible. Use **Automatic movement → Caster stack positioning** to override the setting for a preset.
 
 ## 4.1.1.2 - 2026-12-29 - Passive targets in Engaged mode (Testing)
 
