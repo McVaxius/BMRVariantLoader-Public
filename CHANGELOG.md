@@ -2,7 +2,7 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
-## 4.1.1.4 - 2026-12-29 - Engaged targeting and WigglyQuest combat (Testing)
+## 4.1.1.4 - 2026-12-29 - Engaged targeting and WigglyQuest combat
 
 - **Fixed Engaged targeting startup on the bundled backend.** GMC can apply its targeting rules when a mob resets, including dropping the target and stopping pursuit.
 - **Fixed WigglyQuest combat with automovement off.** GMC runs the active WigglyQuest combat preset so it can fight enemies that aggro during a quest while WigglyQuest controls movement.
