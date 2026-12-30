@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.5 - 2026-12-30 - Suzaku radar and healer settings
+
+- **Fixed a crash when a boss appeared or unloaded while using GMC with God Mod.** Suzaku's Wing and a Prayer warning supports both versions of the encounter API. GMC skips the warning if an older pack cannot provide it on the active API.
+- **Restored GMC healer settings on compatible God Mod builds.** Open `/gmc` and select **Healers** if your God Mod build has no healer settings panel.
+
 ## 4.1.1.4 - 2026-12-29 - Engaged targeting and WigglyQuest combat
 
 - **Fixed Engaged targeting startup on the bundled backend.** GMC can apply its targeting rules when a mob resets, including dropping the target and stopping pursuit.
