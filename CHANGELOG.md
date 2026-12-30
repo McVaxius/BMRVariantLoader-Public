@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.7 - 2026-12-30 - Praetorium cooldown plan migration
+
+- **Fixed bundled cooldown plans failing to install after older God Mod builds saved Praetorium plans.** GMC recognizes those plans under the new encounter entries and preserves their edits and selections.
+
 ## 4.1.1.6 - 2026-12-30 - Crucible compatibility
 
 - **Fixed Crucible of the Unbroken encounter startup across all five boards.** GMC loads cooldown plans and encounter mechanics with either bundled Boss Mod Reborn or God Mod.
