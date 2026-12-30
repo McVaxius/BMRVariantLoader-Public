@@ -2,9 +2,9 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
-## 4.1.1.9 - 2026-12-30 - Combat updates while minimized (Testing)
+## 4.1.1.9 - 2026-12-30 - Combat updates while minimized
 
-- **Testing a fix for missed dodges and stale movement while minimized.** GMC's bundled BossMod now checks mechanics and updates movement on game ticks. Enable testing builds for God Mod Companion in Dalamud to try 4.1.1.9 with the client minimized.
+- **Fixed missed dodges and stale movement while minimized.** GMC's bundled BossMod now checks mechanics and updates movement on game ticks, including when the game window is minimized.
 
 ## 4.1.1.8 - 2026-12-30 - Bundled cooldown plan replacement
 
