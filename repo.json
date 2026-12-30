@@ -21,6 +21,9 @@
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.8/latest.zip"
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v4.1.1.9/latest.zip",
+    "TestingAssemblyVersion": "4.1.1.9",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "- **Testing a fix for missed dodges and stale movement while minimized.** GMC's bundled BossMod now checks mechanics and updates movement on game ticks. Enable testing builds for God Mod Companion in Dalamud to try 4.1.1.9 with the client minimized."
   }
 ]
