@@ -3,7 +3,7 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "4.1.1.0",
+    "AssemblyVersion": "4.1.1.3",
     "Description": "Adds encounters, cooldown plans and an encounter browser. Uses God Mod when enabled and starts its own bundled combat backend otherwise. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -19,11 +19,8 @@
     "Punchline": "Encounters, plans and tools for God Mod or the GMC backend",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v4.1.1.3/latest.zip",
-    "TestingAssemblyVersion": "4.1.1.3",
-    "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- **Fixed pursuit of resetting enemies in Engaged mode.** GMC drops a previously engaged enemy when it loses aggro and breaks off or becomes invulnerable, even while your character is still in combat."
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.3/latest.zip"
   }
 ]
