@@ -3,7 +3,7 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "4.1.1.11",
+    "AssemblyVersion": "4.1.1.14",
     "Description": "Adds encounters, cooldown plans and an encounter browser. Uses God Mod when enabled and starts its own bundled combat backend otherwise.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,11 +20,8 @@
     "Punchline": "Encounters, plans and tools for God Mod or the GMC backend",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public",
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.11/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.11/latest.zip",
-    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/testing-v4.1.1.13/latest.zip",
-    "TestingAssemblyVersion": "4.1.1.13",
-    "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- **Testing only.** This build uses the same plugin dependencies as Stable 4.1.1.11."
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.14/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.14/latest.zip",
+    "DownloadLinkTesting": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v4.1.1.14/latest.zip"
   }
 ]
