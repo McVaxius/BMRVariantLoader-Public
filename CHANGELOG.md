@@ -2,9 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
-## 4.1.1.15 - 2027-01-01 - WigglyQuest combat compatibility (Testing)
+## 4.1.1.15 - 2027-01-01 - WigglyQuest combat compatibility
 
-- **Restored WigglyQuest combat with GMC's bundled BossMod Reborn.** In WigglyQuest 7.5.38 or later, choose **Boss Mod** as the combat module. WigglyQuest can activate its combat preset and restore the previous preset when it finishes.
+Version 7.5.38 or later of WigglyQuest is required for this integration.
+
+- **Restored WigglyQuest combat with GMC's bundled BossMod Reborn.** In WigglyQuest, choose **Boss Mod** as the combat module. WigglyQuest can activate its combat preset and restore the previous preset when it finishes.
 
 ## 4.1.1.14 - 2027-01-01 - FrenRider per-character aggro
 
