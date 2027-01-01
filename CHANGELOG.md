@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.14 - 2027-01-01 - FrenRider per-character aggro
+
+- **Added support for FrenRider per-character aggro settings.** In FrenRider 4.4.0.6 or later, use the **Combat** tab or **GMC aggro** in `/fr mini` to choose a mode for inside and outside duties. Each setting can follow GMC's preference for that location.
+
 ## 4.1.1.13 - 2027-01-01 - Testing build
 
 - **Testing only.** This build uses the same plugin dependencies as Stable 4.1.1.11.
