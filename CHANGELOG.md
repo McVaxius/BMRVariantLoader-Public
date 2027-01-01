@@ -2,11 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
-## 4.1.1.16 - 2027-01-01 - Tank approach and retaliation
+## 4.1.1.16 - 2027-01-01 - Combat approach and retaliation
 
-2.3 yalms from the target's hitbox is the approach goal for **FRENRIDER - TANK**.
-
-- **Warrior uses Tomahawk outside melee range**, including after combat has already started.
+- **Tank and melee presets approach to 2.3 yalms from the target's hitbox.** Warrior can use Tomahawk during combat while closing in. Dragoon can use Piercing Talon, Reaper can use Harpe, Samurai can use Enpi, and Viper can use Writhing Snap. Monk can use Thunderclap to close the gap.
+- **Ranged and healer presets approach to 24 yalms from the target's hitbox.** FrenRider's automatic healer selection uses the updated ranged preset. **FRENRIDER - HEALER** is also available for manual selection.
 - **Automatic targeting prefers the closest eligible enemy attacking you** when you have no selected or forced target and the encounter has no higher-priority target.
 
 ## 4.1.1.15 - 2027-01-01 - WigglyQuest combat compatibility
