@@ -4,7 +4,7 @@ Only content marked Public is listed. Entries describe released versions unless 
 
 ## 4.1.1.13 - 2027-01-01 - Testing build
 
-- **Testing only.** This update addresses a reinstall error during testing.
+- **Testing only.** This build uses the same plugin dependencies as Stable 4.1.1.11.
 
 ## 4.1.1.12 - 2026-12-31 - Testing build
 
