@@ -2,6 +2,13 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.16 - 2027-01-01 - Tank approach and retaliation
+
+2.3 yalms from the target's hitbox is the approach goal for **FRENRIDER - TANK**.
+
+- **Warrior uses Tomahawk outside melee range**, including after combat has already started.
+- **Automatic targeting prefers the closest eligible enemy attacking you** when you have no selected or forced target and the encounter has no higher-priority target.
+
 ## 4.1.1.15 - 2027-01-01 - WigglyQuest combat compatibility
 
 Version 7.5.38 or later of WigglyQuest is required for this integration.
