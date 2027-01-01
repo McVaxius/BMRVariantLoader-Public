@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.13 - 2027-01-01 - Testing build
+
+- **Testing only.** This update addresses a reinstall error during testing.
+
 ## 4.1.1.12 - 2026-12-31 - Testing build
 
 - **Testing only.** This build is available through Dalamud's Testing channel.
