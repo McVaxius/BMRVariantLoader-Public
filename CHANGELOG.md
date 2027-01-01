@@ -2,6 +2,11 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.17 - 2027-01-01 - Nearby attackers and combat approach
+
+- **Fixed automatic targeting of nearby attackers.** Enemies attacking you or your party within 25 yalms take priority among ordinary eligible targets, even when a farther enemy is already selected. All Eligible and Engaged also prefer the nearest eligible enemy when there are no nearby attackers.
+- **Fixed a stalled approach to distant enemies in bundled BossMod Reborn.** Presets that stay within attack range now give the local pathfinder a goal toward the selected enemy when its attack range lies outside the current navigation grid.
+
 ## 4.1.1.16 - 2027-01-01 - Combat approach and retaliation
 
 - **Tank and melee presets approach to 2.3 yalms from the target's hitbox.** Warrior can use Tomahawk during combat while closing in. Dragoon can use Piercing Talon, Reaper can use Harpe, Samurai can use Enpi, and Viper can use Writhing Snap. Monk can use Thunderclap to close the gap.
