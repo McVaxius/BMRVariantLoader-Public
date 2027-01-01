@@ -2,6 +2,10 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.12 - 2026-12-31 - Testing build
+
+- **Testing only.** This build is available through Dalamud's Testing channel.
+
 ## 4.1.1.11 - 2026-12-31 - Aggro settings by duty
 
 - **Added separate aggro settings for inside and outside duties.** Open `/gmc` and select **Duty Settings** to find both dropdowns and descriptions of all six modes. GMC defaults to **Auto** outside duties and **Engaged** inside.
