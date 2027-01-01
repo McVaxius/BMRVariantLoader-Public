@@ -2,6 +2,13 @@
 
 Only content marked Public is listed. Entries describe released versions unless marked Upcoming; encounter improvements do not imply a verified live clear.
 
+## 4.1.1.11 - 2026-12-31 - Aggro settings by duty
+
+- **Added separate aggro settings for inside and outside duties.** Open `/gmc` and select **Duty Settings** to find both dropdowns and descriptions of all six modes. GMC defaults to **Auto** outside duties and **Engaged** inside.
+- **Fixed Engaged retaliation.** GMC fights back when an enemy attacks you or a party member, and can keep fighting an enemy your party is already engaged with during a duty.
+- **Fixed recovery of missing bundled presets.** GMC restores missing presets such as `FRENRIDER - RANGED` while its runtime is active.
+- **Brought the Fren Rider automatic targeting startup fix to Stable.** GMC exposes the targeting setting that Fren Rider reads before enabling automatic targeting.
+
 ## 4.1.1.10 - 2026-12-30 - Fren Rider automatic targeting (Testing)
 
 - **Fixed automatic targeting startup with Fren Rider.** GMC's bundled BossMod exposes the targeting setting that Fren Rider reads before enabling automatic targeting. With Fren Rider set to use automatic targeting, the follower can pick up an enemy already fighting the party without a manual target selection.
